@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F2F2F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <include layout="@layout/view_header" />
+
+        <!-- Segment 1: Background bergambar snowwhite.png -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="500dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:id="@+id/imageBackground" />
+
+            <!-- Overlay gelap 50% -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#80000000" />
+
+            <!-- Tombol back di kiri atas -->
+            <ImageView
+                android:id="@+id/buttonBack"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_margin="16dp"
+                android:layout_gravity="start|top"
+                android:src="@android:drawable/ic_menu_revert"
+                android:background="@android:color/transparent"
+                app:tint="#FFFFFF" />
+
+
+            <!-- Konten dalam segment -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:padding="24dp">
+
+
+                <ImageView
+                    android:layout_width="220dp"
+                    android:layout_height="330dp"
+                    android:scaleType="fitCenter"
+                    android:layout_marginBottom="16dp"
+                    android:id="@+id/imageMainMovie"/>
+
+                <!-- Judul -->
+                <TextView
+                    android:id="@+id/movieTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Judul Film"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="8dp" />
+
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginBottom="16dp"
+                    android:fadeScrollbars="false"
+                    android:scrollbars="vertical">
+
+                    <TextView
+                        android:id="@+id/movieDescription"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Deskripsi Film"
+                        android:textSize="14sp"
+                        android:textColor="#FFFFFF"
+                        android:lineSpacingExtra="4dp"
+                        android:paddingEnd="8dp" />
+                </ScrollView>
+
+                <!-- Tombol Play -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/ic_media_play"
+                        android:layout_marginEnd="8dp"
+                        app:tint="#FFFFFF" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="WATCH THE TRAILER"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="24dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            >
+
+            <!-- Bagian kiri: Bintang dan Votes -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:orientation="vertical" android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rp 50.000"
+                    android:textColor="#000000"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- 5 bintang, bisa gunakan drawable bintang yang sudah ada -->
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/btn_star_big_on"
+                        android:layout_marginEnd="4dp"
+                        app:tint="#FFD700" />
+
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/btn_star_big_on"
+                        android:layout_marginEnd="4dp"
+                        app:tint="#FFD700" />
+
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/btn_star_big_on"
+                        android:layout_marginEnd="4dp"
+                        app:tint="#FFD700" />
+
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/btn_star_big_on"
+                        android:layout_marginEnd="4dp"
+                        app:tint="#FFD700" />
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/btn_star_big_on"
+                        android:layout_marginEnd="4dp"
+                        app:tint="#FFD700" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 Votes"
+                    android:textColor="#000000"
+                    android:textSize="12sp"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <!-- Bagian kanan: Tombol BUY TICKETS -->
+            <Button
+                android:id="@+id/btnBuy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY TICKETS"
+                android:backgroundTint="#000000"
+                android:paddingLeft="24dp"
+                android:paddingRight="24dp"
+                android:textAllCaps="false"
+                android:textColor="#E8D490"/>
+        </LinearLayout>
+
+        <!-- Segmen 1: NOW SHOWING IN CINEMAS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NOW SHOWING IN CINEMAS"
+                android:textSize="18sp"
+                android:textColor="#222D73"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/imageMovie1"
+                        android:layout_width="200dp"
+                        android:layout_height="300dp"
+                        android:src="@drawable/movie_lilo"
+                        android:layout_marginEnd="16dp" />
+
+                    <!-- Movie image slider -->
+                    <ImageView
+                        android:id="@+id/imageMovie2"
+                        android:layout_width="200dp"
+                        android:layout_height="300dp"
+                        android:src="@drawable/movie_spiderman"
+                        android:layout_marginEnd="16dp" />
+
+                    <ImageView
+                        android:id="@+id/imageMovie3"
+                        android:layout_width="200dp"
+                        android:layout_height="300dp"
+                        android:src="@drawable/movie_lalaland"
+                        android:layout_marginEnd="16dp" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <include layout="@layout/view_footer" />
+    </LinearLayout>
+</ScrollView>

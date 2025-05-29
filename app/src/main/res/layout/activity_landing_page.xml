@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="169dp"
+        android:layout_height="169dp"
+        android:src="@drawable/logo_hn_biru"
+        android:layout_gravity="center"
+        />
+
+    <Button
+        android:id="@+id/btnExplore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mari Jelajahi!"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#222D73"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

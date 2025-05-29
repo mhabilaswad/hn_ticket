@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="169dp"
+        android:layout_height="169dp"
+        android:src="@drawable/logo_hn_biru"
+        android:layout_gravity="center"
+        />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selamat Datang!"
+        android:textColor="#222D73"
+        android:textSize="24sp"
+        android:layout_marginTop="24dp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="yey! kamu berhasil masuk. selamat datang di aplikasi kami dan semoga pengalamanmu menyenangkan"
+        android:textColor="#666666"
+        android:textSize="14sp"
+        android:layout_marginTop="16dp"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LANJUTKAN"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#222D73"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>

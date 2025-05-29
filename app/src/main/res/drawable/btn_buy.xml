@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#283488"/> <!-- Warna background hitam -->
+    <corners android:radius="16dp"/> <!-- Radius sudut bulat -->
+</shape>

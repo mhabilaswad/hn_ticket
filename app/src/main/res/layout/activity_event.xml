@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F2F2F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <include layout="@layout/view_header" />
+
+        <!-- Segmen 1: Banner Event -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="500dp">
+
+            <!-- Background -->
+            <ImageView
+                android:id="@+id/imageBackground"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"/>
+
+            <!-- Overlay -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#80000000" />
+
+            <!-- Back Button -->
+            <ImageView
+                android:id="@+id/buttonBack"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_margin="16dp"
+                android:layout_gravity="start|top"
+                android:src="@android:drawable/ic_menu_revert"
+                android:background="@android:color/transparent"
+                app:tint="#FFFFFF" />
+
+            <!-- Konten -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:padding="24dp">
+
+                <!-- Poster Event -->
+                <ImageView
+                    android:id="@+id/imageMainEvent"
+                    android:layout_width="320dp"
+                    android:layout_height="330dp"
+                    android:scaleType="fitCenter"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Nama Event -->
+                <TextView
+                    android:id="@+id/eventTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Deskripsi Event -->
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginBottom="16dp"
+                    android:fadeScrollbars="false"
+                    android:scrollbars="vertical">
+
+                    <TextView
+                        android:id="@+id/eventDescription"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="#FFFFFF"
+                        android:lineSpacingExtra="4dp"
+                        android:paddingEnd="8dp" />
+
+                </ScrollView>
+
+                <!-- Tombol View Location -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@android:drawable/ic_dialog_map"
+                        android:layout_marginEnd="8dp"
+                        app:tint="#FFFFFF" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VIEW LOCATION"
+                        android:textSize="16sp"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Detail & Ticket Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="24dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Detail Waktu dan Lokasi -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rp 175.000"
+                    android:textColor="#000000"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sabtu, 17 Agustus 2025"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Lapangan Merdeka, Jakarta"
+                    android:textColor="#000000"
+                    android:textSize="12sp"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+
+            <!-- Bagian kanan: Tombol BUY TICKETS -->
+            <Button
+                android:id="@+id/btnBuy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY TICKETS"
+                android:backgroundTint="#000000"
+                android:paddingLeft="24dp"
+                android:paddingRight="24dp"
+                android:textAllCaps="false"
+                android:textColor="#E8D490"/>
+        </LinearLayout>
+
+        <!-- Segmen Tambahan: Other Events -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OTHER EVENTS"
+                android:textSize="18sp"
+                android:textColor="#222D73"
+                android:textStyle="bold" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/imageEvent1"
+                        android:layout_width="200dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/event_bruno"
+                        android:layout_marginEnd="16dp" />
+
+                    <ImageView
+                        android:id="@+id/imageEvent2"
+                        android:layout_width="200dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/event_keshi"
+                        android:layout_marginEnd="16dp" />
+
+                    <ImageView
+                        android:id="@+id/imageEvent3"
+                        android:layout_width="200dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/event_sheila"
+                        android:layout_marginEnd="16dp" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <!-- Footer -->
+        <include layout="@layout/view_footer" />
+    </LinearLayout>
+</ScrollView>

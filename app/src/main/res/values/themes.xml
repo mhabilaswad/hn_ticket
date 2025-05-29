@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HNTiket" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Splash Screen Customization -->
+        <item name="android:windowSplashScreenBackground" tools:ignore="NewApi">@color/white</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:ignore="NewApi">@drawable/splash</item>
+        <item name="android:windowSplashScreenIconBackgroundColor" tools:ignore="NewApi">@color/white</item>
+    </style>
+
+    <style name="Theme.HNTiket" parent="Base.Theme.HNTiket" />
+</resources>
