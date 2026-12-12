@@ -1,62 +1,92 @@
-# HN Tiket
+# HN Tiket - Movie and Event Ticket Booking App
 
-Aplikasi Android untuk pemesanan tiket film dan event di Indonesia. Dibangun menggunakan Kotlin, SQLite, dan Material Design.
+## Overview
 
-## Fitur
+HN Tiket is an Android application developed to provide a simple platform for browsing and booking movie and event tickets in Indonesia.
 
-- **Landing Page**: Halaman pembuka aplikasi.
-- **Register & Login**: Daftar dan masuk menggunakan nomor telepon dan password.
-- **Home**: Lihat daftar film dan event yang sedang berlangsung.
-- **Detail Movie/Event**: Lihat detail film/event, termasuk gambar, deskripsi, dan harga tiket.
-- **Booking Ticket**: Pesan tiket dengan mengisi nama dan nomor telepon, pilih metode pembayaran.
-- **Profile**: Lihat profil user dan daftar tiket yang sudah dibeli, bisa hapus tiket.
-- **Logout**: Keluar dari aplikasi dan hapus sesi user.
+Users can explore available movies and events, view ticket details, register and log in using their phone numbers, and manage their purchased tickets through a personal profile.
 
-## Struktur Database
+The application uses SQLite for local data storage and Kotlin for Android development.
 
-- **User**: Disimpan di `users.db` (SQLite)
-  - Kolom: id, fullname, phone, password
-- **Ticket**: Disimpan di `tickets.db` (SQLite)
-  - Kolom: id, name, phone, title, created_at
+## Key Features
 
-## Instalasi & Build
+- **User Registration and Login:** Create an account and authenticate using a phone number and password.
+- **Home Page:** Browse available movies and events.
+- **Movie and Event Details:** View descriptions, images, and ticket prices.
+- **Ticket Booking:** Book tickets by providing customer information and selecting a payment method.
+- **User Profile:** View account information and previously purchased tickets.
+- **Ticket Management:** View and delete stored ticket records.
+- **Session Management:** Log out and clear the active user session.
 
-1. Clone repo ini.
-2. Buka di Android Studio / VS Code.
-3. Sync Gradle dan build project.
-4. Jalankan di emulator atau perangkat Android (minSdk 24).
+## Technology Stack
 
-## Struktur Folder
+- **Programming Language:** Kotlin
+- **Database:** SQLite
+- **UI Components:** Material Design
+- **Android Libraries:** AndroidX, Material Components
+- **Build System:** Gradle
+- **Development Environment:** Android Studio
 
-- `app/src/main/java/com/example/hntiket/` : Source code utama (Activity, Adapter, Database Helper, Model)
-- `app/src/main/res/layout/` : Layout XML untuk UI
-- `app/src/main/res/drawable/` : Asset gambar dan shape
-- `app/src/main/res/values/` : Resource values (color, string, theme)
-- `app/src/main/AndroidManifest.xml` : Konfigurasi manifest aplikasi
+## Database Structure
 
-## Library & Tools
+The application uses two local SQLite databases:
 
-- Kotlin
-- AndroidX
-- Material Components
-- SQLite (manual, tanpa Room)
-- Gradle
+| Database | Description |
+|---|---|
+| `users.db` | Stores user account information, including ID, full name, phone number, and password. |
+| `tickets.db` | Stores ticket records, including ID, customer name, phone number, ticket title, and creation date. |
 
-## Cara Penggunaan
+## Project Structure
 
-1. Buka aplikasi, mulai dari Landing Page.
-2. Register akun baru, lalu login.
-3. Jelajahi film/event, klik untuk detail.
-4. Pesan tiket, isi data, pilih metode pembayaran.
-5. Lihat tiket di halaman Profile.
-6. Logout jika selesai.
+```text
+hn-tiket/
+│
+└── app/
+    └── src/
+        └── main/
+            ├── java/com/example/hntiket/
+            │   ├── Activities
+            │   ├── Adapters
+            │   ├── Database Helpers
+            │   └── Models
+            │
+            ├── res/
+            │   ├── layout/
+            │   ├── drawable/
+            │   └── values/
+            │
+            └── AndroidManifest.xml
+```
 
-## Kontributor
+## Installation and Setup
 
-- Muhammad Habil Aswad
-- Muhammad Nabil Maulana
+1. Clone this repository.
+2. Open the project in Android Studio.
+3. Sync the Gradle dependencies.
+4. Build the application.
+5. Run it on an Android emulator or physical device.
 
----
+**Minimum Android SDK:** API 24 (Android 7.0).
 
-**Catatan:**  
-Aplikasi ini menggunakan database lokal (SQLite), sehingga data user dan tiket hanya tersimpan di perangkat.
+## Usage
+
+1. Open the application and navigate through the landing page.
+2. Register a new account and log in.
+3. Browse available movies and events.
+4. Select an item to view its details.
+5. Book a ticket by entering the required information and selecting a payment method.
+6. View purchased tickets in the profile section.
+7. Log out when finished.
+
+## Contributors
+
+- **Muhammad Habil Aswad**
+- **Muhammad Nabil Maulana**
+
+## Project Context
+
+Developed as a university project to apply Android application development, local database management, and mobile user interface design.
+
+## Notes
+
+This application uses local SQLite databases. User and ticket data are stored on the device and are not synchronized with a remote server.
